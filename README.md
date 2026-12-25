@@ -2,9 +2,13 @@
 
 **刚日论经，柔日读史。**
 
-我研究企业，也读历史。看一家企业，我想知道它上一笔生意是怎么做成的。读一段历史，我常常想，当事人那时还有哪些选择？
+向前看十年，向后看三千年。我希望自己始终是一个对科技充满好奇、对历史心怀敬意的投资人。
 
-I study businesses and read history. How did a company win its last order? What choices did someone have before we knew how the story ended?
+我关心人工智能和算力革命会怎样改变一门生意，也想从历史中的人性与博弈，读懂今天的经济周期。
+
+I try to look ten years ahead and three thousand years back. As an investor, I hope to stay curious about technology and keep a deep respect for history.
+
+I study how AI and computing power change the way businesses work. When I look at economic cycles, I also turn to history to understand how people make choices and respond to one another.
 
 ## 作品 · Projects
 
