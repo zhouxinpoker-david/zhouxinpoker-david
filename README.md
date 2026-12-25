@@ -1,14 +1,17 @@
-# 周鑫 · David Zhou
+# 大卫 · David
 
 **刚日论经，柔日读史。**
 
-向前看十年，向后看三千年。我希望自己始终是一个对科技充满好奇、对历史心怀敬意的投资人。
+向前看十年，向后看三千年。我是大卫，一个对科技好奇、对历史心怀敬意的投资人。
 
-我关心人工智能和算力革命会怎样改变一门生意，也想从历史中的人性与博弈，读懂今天的经济周期。
+算力越来越便宜，什么会变贵？秦朝亡了，秦军的老骑士去了哪里？有些问题，我在播客里和朋友聊，有些留在案头慢慢写。
 
-I try to look ten years ahead and three thousand years back. As an investor, I hope to stay curious about technology and keep a deep respect for history.
+I’m David, an investor with a curiosity about technology and a deep respect for history. What gets more expensive as computing gets cheaper? What happens to the skills of an army when a dynasty falls?
 
-I study how AI and computing power change the way businesses work. When I look at economic cycles, I also turn to history to understand how people make choices and respond to one another.
+## 投资实战派 · Podcast
+
+- [投资实战派 E218 · 从一瓶茅台看企业的北极星指标](https://www.xiaoyuzhoufm.com/episode/6b2a8b17ee39310e2e09c625)
+- [投资实战派 E199 · AI 做投研，哪些判断还得自己做？](https://www.xiaoyuzhoufm.com/episode/6aa3ce2f492687f6aad86b6d)
 
 ## 作品 · Projects
 
@@ -17,8 +20,8 @@ I study how AI and computing power change the way businesses work. When I look a
 
 ## 案头手记 · Essays
 
-- [多卖一百杯，能多赚多少钱？](https://zhouxinpoker-david.github.io/lemonade.html) · [What are a hundred extra cups worth?](https://zhouxinpoker-david.github.io/lemonade-en.html)
-- [卖炭翁等来了一场好雪](https://zhouxinpoker-david.github.io/charcoal.html) · [The charcoal seller gets his snow](https://zhouxinpoker-david.github.io/charcoal-en.html)
+- [一瓶茅台，该看哪个价？](https://zhouxinpoker-david.github.io/three-prices.html) · [Three prices for one bottle of Moutai](https://zhouxinpoker-david.github.io/three-prices-en.html)
+- [刘邦的骑兵，听谁的？](https://zhouxinpoker-david.github.io/cavalry.html) · [Whose orders would the cavalry follow?](https://zhouxinpoker-david.github.io/cavalry-en.html)
 - [为什么给 AI 留一盏灯？](https://zhouxinpoker-david.github.io/a-light.html) · [Why leave a light on for AI?](https://zhouxinpoker-david.github.io/a-light-en.html)
 
 [个人官网](https://zhouxinpoker-david.github.io/) · [Website in English](https://zhouxinpoker-david.github.io/en.html)
